@@ -1,0 +1,24 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>StadiumCompany, présentation provisoire | Maria Kipanda Tuleki</title><link rel="stylesheet" href="assets/styles.css"><link rel="stylesheet" href="assets/e5.css"><link rel="stylesheet" href="assets/portfolio.css"><script src="assets/menu.js" defer></script></head><body class="portfolio-page"><a class="skip" href="#contenu">Aller au contenu</a><header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html">Portfolio</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+        <nav id="navigation" aria-label="Navigation principale">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="e5.html">Épreuve E5</a></li>
+            <li><a href="e6.html" aria-current="page">Épreuve E6</a></li>
+            <li><a href="entreprise.html">Entreprise</a></li>
+            <li><a href="veille.html">Veille technologique</a></li>
+            <li><a href="parcours.html">Parcours et CV</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header><main id="contenu" tabindex="-1"><section class="hero"><div class="wrap"><p class="eyebrow">Deuxième année · Depuis septembre 2026</p><h1>StadiumCompany</h1><p class="intro">Architecture de référence et documentation provisoires.</p></div></section><section class="wrap block prose"><h2>Périmètre et état d’avancement</h2><p>Environnement annoncé : VMware, pfSense, Windows Server 2025 et Windows 11. Cette présentation repose sur les informations disponibles ; aucune machine virtuelle n’a été consultée pour la préparer. Les tests ne sont pas présentés comme validés.</p></section><section class="wrap block prose"><h2>Architecture générale</h2><figure class="network-figure"><img src="assets/images/stadium-provisoire.svg" alt="Schéma provisoire : Heimdall pfSense dessert quatre segments, serveur, équipe, Wi-Fi et DMZ. Le raccordement des autres machines reste à confirmer."><figcaption>Schéma de référence provisoire. Les raccordements réels des machines restent à vérifier.</figcaption></figure></section><section class="wrap block prose"><h2>Rôles et adressage connu</h2><div class="table-scroll"><table><caption>Informations connues, sans validation de configuration actuelle</caption><thead><tr><th>Machine</th><th>Rôle</th><th>Adressage</th><th>Statut</th></tr></thead><tbody><tr><td>Heimdall</td><td>pfSense</td><td>WAN 192.168.44.20 ; LAN_SERVER 172.20.1.1/24 ; LAN_EQUIPE 172.20.2.1/24 ; LAN_WIFI 172.20.3.1/24 ; LAN_DMZ 172.20.4.1/24</td><td>Architecture de référence</td></tr><tr><td>Hermes</td><td>Windows Server 2025, AD DS et DNS principal</td><td>Dernier adressage connu : 172.20.0.14 ; passerelle 172.20.0.250</td><td>À vérifier avec la configuration actuelle</td></tr><tr><td>Ares</td><td>DNS secondaire</td><td>À renseigner</td><td>Configuration à documenter</td></tr><tr><td>Kratos 1 et Kratos 2</td><td>DHCP</td><td>À renseigner</td><td>Basculement prévu, non validé</td></tr><tr><td>Neptune 1 et Neptune 2</td><td>Clients Windows 11</td><td>À renseigner</td><td>Tests à documenter</td></tr></tbody></table></div><p>Point à résoudre : l’ancien réseau 172.20.0.0 de Hermes ne correspond pas aux quatre interfaces LAN de référence indiquées pour Heimdall. Aucune correction d’adresse n’est inventée.</p></section><section class="wrap block prose"><h2>Trame du cahier de recette</h2><ul><li>Segmentation : scénario, source, destination, résultat attendu, observation et preuve à renseigner.</li><li>AD DS / DNS : jonction au domaine et résolution de noms à tester.</li><li>DHCP : attribution d’un bail et basculement à préparer et à exécuter.</li><li>Sécurisation : règles de filtrage et accès selon les profils à vérifier.</li></ul><p>Statut de tous ces scénarios : à documenter ou à exécuter. Aucun résultat de test n’est prérempli.</p></section><section class="wrap block prose"><h2>Documentation technique</h2><p>La documentation définitive sera enrichie avec les configurations vérifiées et les captures sélectionnées lors des travaux de formation.</p></section></main><footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Portfolio</p>
+        <ul aria-label="Profils professionnels">
+          <li><a href="https://github.com/imriiama">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/maria-kipanda-tuleki/">LinkedIn</a></li>
+        </ul>
+      </div>
+    </footer></body></html>
