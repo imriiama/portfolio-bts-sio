@@ -71,3 +71,11 @@
   .home-project-list article { grid-template-columns: minmax(0, 1fr); }
   .home-certifications { grid-template-columns: minmax(0, 1fr); }
 }
+
+.home-intro-grid { grid-template-columns: minmax(0, 1fr) 220px; gap: clamp(2rem, 5vw, 4rem); }
+.home-portrait { width: 220px; padding: .5rem; background: var(--ivoire); justify-self: end; }
+.home-experience .home-prose h3:not(:first-child) { margin-top: 1.8rem; }
+@media (max-width: 42rem) {
+ .home-intro-grid { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+ .home-portrait { width: 165px; justify-self: center; }
+}
